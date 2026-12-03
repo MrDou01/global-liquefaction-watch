@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_utc": "2026-09-10T13:29:25.520Z",
-  "last_success_utc": "2026-12-02T17:45:03.121Z",
+  "last_success_utc": "2026-12-03T04:38:51.479Z",
   "execution": "GitHub-hosted monitor; not local computer",
   "events": {
     "us7000tgrk": {
@@ -690,7 +690,7 @@
     },
     "us6000ue3p": {
       "first_seen_utc": "2026-11-28T13:27:33.290Z",
-      "last_seen_utc": "2026-12-02T17:45:03.121Z",
+      "last_seen_utc": "2026-12-03T04:38:51.479Z",
       "event_id": "us6000ue3p",
       "revision": "1795958514425",
       "origin_utc": "2026-11-28T13:15:07.475Z",
@@ -708,7 +708,7 @@
     },
     "us6000uee7": {
       "first_seen_utc": "2026-11-30T03:58:20.588Z",
-      "last_seen_utc": "2026-12-02T17:45:03.121Z",
+      "last_seen_utc": "2026-12-03T04:38:51.479Z",
       "event_id": "us6000uee7",
       "revision": "1796095174794",
       "origin_utc": "2026-11-30T03:12:50.907Z",
@@ -726,9 +726,9 @@
     },
     "us6000uee5": {
       "first_seen_utc": "2026-11-30T03:58:20.588Z",
-      "last_seen_utc": "2026-12-02T17:45:03.121Z",
+      "last_seen_utc": "2026-12-03T04:38:51.479Z",
       "event_id": "us6000uee5",
-      "revision": "1796188707223",
+      "revision": "1796267866573",
       "origin_utc": "2026-11-30T03:07:41.480Z",
       "magnitude": 7.4,
       "magnitude_type": "mww",
@@ -744,7 +744,7 @@
     },
     "us6000uei4": {
       "first_seen_utc": "2026-11-30T15:10:26.425Z",
-      "last_seen_utc": "2026-12-02T17:45:03.121Z",
+      "last_seen_utc": "2026-12-03T04:38:51.479Z",
       "event_id": "us6000uei4",
       "revision": "1796180774141",
       "origin_utc": "2026-11-30T13:36:01.024Z",
@@ -762,11 +762,11 @@
     }
   },
   "limitations": "30-minute polling may be delayed. A detection or dispatch is not a computed/published probability. Missing PGA or validated regional inputs must wait.",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-11-25T04%3A02%3A32.704Z&endtime=2026-12-02T17%3A45%3A03.121Z&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-11-25T17%3A45%3A03.121Z&endtime=2026-12-03T04%3A38%3A51.479Z&orderby=time&limit=20000",
   "private_compute_enabled": false,
   "trigger": "schedule",
-  "last_automatic_success_utc": "2026-12-02T17:45:03.121Z",
-  "last_automatic_run_id": "46934445349",
-  "last_run_id": "46934445349",
+  "last_automatic_success_utc": "2026-12-03T04:38:51.479Z",
+  "last_automatic_run_id": "47036771820",
+  "last_run_id": "47036771820",
   "poll_interval_minutes": 30
 }
