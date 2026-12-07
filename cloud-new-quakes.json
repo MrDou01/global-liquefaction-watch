@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_utc": "2026-09-10T13:29:25.520Z",
-  "last_success_utc": "2026-12-07T00:32:25.117Z",
+  "last_success_utc": "2026-12-07T03:01:34.701Z",
   "execution": "GitHub-hosted monitor; not local computer",
   "events": {
     "us7000tgrk": {
@@ -708,7 +708,7 @@
     },
     "us6000uee7": {
       "first_seen_utc": "2026-11-30T03:58:20.588Z",
-      "last_seen_utc": "2026-12-07T00:32:25.117Z",
+      "last_seen_utc": "2026-12-07T03:01:34.701Z",
       "event_id": "us6000uee7",
       "revision": "1796095174794",
       "origin_utc": "2026-11-30T03:12:50.907Z",
@@ -726,7 +726,7 @@
     },
     "us6000uee5": {
       "first_seen_utc": "2026-11-30T03:58:20.588Z",
-      "last_seen_utc": "2026-12-07T00:32:25.117Z",
+      "last_seen_utc": "2026-12-07T03:01:34.701Z",
       "event_id": "us6000uee5",
       "revision": "1796527074507",
       "origin_utc": "2026-11-30T03:07:41.480Z",
@@ -744,7 +744,7 @@
     },
     "us6000uei4": {
       "first_seen_utc": "2026-11-30T15:10:26.425Z",
-      "last_seen_utc": "2026-12-07T00:32:25.117Z",
+      "last_seen_utc": "2026-12-07T03:01:34.701Z",
       "event_id": "us6000uei4",
       "revision": "1796523893374",
       "origin_utc": "2026-11-30T13:36:01.024Z",
@@ -762,7 +762,7 @@
     },
     "us6000ufsm": {
       "first_seen_utc": "2026-12-05T01:59:34.186Z",
-      "last_seen_utc": "2026-12-07T00:32:25.117Z",
+      "last_seen_utc": "2026-12-07T03:01:34.701Z",
       "event_id": "us6000ufsm",
       "revision": "1796509488571",
       "origin_utc": "2026-12-04T22:15:57.515Z",
@@ -780,7 +780,7 @@
     },
     "us6000ufvn": {
       "first_seen_utc": "2026-12-05T11:02:55.817Z",
-      "last_seen_utc": "2026-12-07T00:32:25.117Z",
+      "last_seen_utc": "2026-12-07T03:01:34.701Z",
       "event_id": "us6000ufvn",
       "revision": "1796536633910",
       "origin_utc": "2026-12-05T05:49:35.412Z",
@@ -798,11 +798,11 @@
     }
   },
   "limitations": "30-minute polling may be delayed. A detection or dispatch is not a computed/published probability. Missing PGA or validated regional inputs must wait.",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-11-29T21%3A07%3A55.543Z&endtime=2026-12-07T00%3A32%3A25.117Z&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-11-30T00%3A32%3A25.117Z&endtime=2026-12-07T03%3A01%3A34.701Z&orderby=time&limit=20000",
   "private_compute_enabled": false,
   "trigger": "schedule",
-  "last_automatic_success_utc": "2026-12-07T00:32:25.117Z",
-  "last_automatic_run_id": "47723044420",
-  "last_run_id": "47723044420",
+  "last_automatic_success_utc": "2026-12-07T03:01:34.701Z",
+  "last_automatic_run_id": "47739490077",
+  "last_run_id": "47739490077",
   "poll_interval_minutes": 30
 }
