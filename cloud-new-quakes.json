@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_utc": "2026-09-10T13:29:25.520Z",
-  "last_success_utc": "2026-12-18T07:49:12.586Z",
+  "last_success_utc": "2026-12-18T14:15:24.024Z",
   "execution": "GitHub-hosted monitor; not local computer",
   "events": {
     "us7000tgrk": {
@@ -795,14 +795,32 @@
       "source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
       "eligible": true,
       "status": "recorded_monitor_only"
+    },
+    "us7000u727": {
+      "first_seen_utc": "2026-12-18T14:15:24.024Z",
+      "last_seen_utc": "2026-12-18T14:15:24.024Z",
+      "event_id": "us7000u727",
+      "revision": "1797603046007",
+      "origin_utc": "2026-12-18T12:54:45.853Z",
+      "magnitude": 7.1,
+      "magnitude_type": "mww",
+      "coordinates": [
+        147.6085,
+        44.0264,
+        79.744
+      ],
+      "place": "East of Hokkaido, Japan",
+      "source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "eligible": true,
+      "status": "recorded_monitor_only"
     }
   },
   "limitations": "30-minute polling may be delayed. A detection or dispatch is not a computed/published probability. Missing PGA or validated regional inputs must wait.",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-11T07%3A00%3A09.992Z&endtime=2026-12-18T07%3A49%3A12.586Z&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-11T07%3A49%3A12.586Z&endtime=2026-12-18T14%3A15%3A24.024Z&orderby=time&limit=20000",
   "private_compute_enabled": false,
   "trigger": "schedule",
-  "last_automatic_success_utc": "2026-12-18T07:49:12.586Z",
-  "last_automatic_run_id": "50251254819",
-  "last_run_id": "50251254819",
+  "last_automatic_success_utc": "2026-12-18T14:15:24.024Z",
+  "last_automatic_run_id": "50313183746",
+  "last_run_id": "50313183746",
   "poll_interval_minutes": 30
 }
