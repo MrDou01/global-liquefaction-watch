@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_utc": "2026-09-10T13:29:25.520Z",
-  "last_success_utc": "2026-12-29T02:12:13.956Z",
+  "last_success_utc": "2026-12-29T04:48:42.360Z",
   "execution": "GitHub-hosted monitor; not local computer",
   "events": {
     "us7000tgrk": {
@@ -816,11 +816,11 @@
     }
   },
   "limitations": "30-minute polling may be delayed. A detection or dispatch is not a computed/published probability. Missing PGA or validated regional inputs must wait.",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-21T22%3A52%3A54.351Z&endtime=2026-12-29T02%3A12%3A13.956Z&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-22T02%3A12%3A13.956Z&endtime=2026-12-29T04%3A48%3A42.360Z&orderby=time&limit=20000",
   "private_compute_enabled": false,
   "trigger": "schedule",
-  "last_automatic_success_utc": "2026-12-29T02:12:13.956Z",
-  "last_automatic_run_id": "52431168660",
-  "last_run_id": "52431168660",
+  "last_automatic_success_utc": "2026-12-29T04:48:42.360Z",
+  "last_automatic_run_id": "52451505274",
+  "last_run_id": "52451505274",
   "poll_interval_minutes": 30
 }
