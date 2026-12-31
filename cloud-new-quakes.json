@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_utc": "2026-09-10T13:29:25.520Z",
-  "last_success_utc": "2026-12-31T10:16:49.060Z",
+  "last_success_utc": "2026-12-31T15:37:23.921Z",
   "execution": "GitHub-hosted monitor; not local computer",
   "events": {
     "us7000tgrk": {
@@ -816,9 +816,9 @@
     },
     "us7000u9d2": {
       "first_seen_utc": "2026-12-30T16:13:33.369Z",
-      "last_seen_utc": "2026-12-31T10:16:49.060Z",
+      "last_seen_utc": "2026-12-31T15:37:23.921Z",
       "event_id": "us7000u9d2",
-      "revision": "1798702012067",
+      "revision": "1798722879794",
       "origin_utc": "2026-12-30T13:08:41.538Z",
       "magnitude": 6,
       "magnitude_type": "mww",
@@ -834,9 +834,9 @@
     },
     "us7000u9hv": {
       "first_seen_utc": "2026-12-31T07:05:48.468Z",
-      "last_seen_utc": "2026-12-31T10:16:49.060Z",
+      "last_seen_utc": "2026-12-31T15:37:23.921Z",
       "event_id": "us7000u9hv",
-      "revision": "1798704723308",
+      "revision": "1798724352970",
       "origin_utc": "2026-12-31T02:17:00.127Z",
       "magnitude": 6,
       "magnitude_type": "mww",
@@ -852,11 +852,11 @@
     }
   },
   "limitations": "30-minute polling may be delayed. A detection or dispatch is not a computed/published probability. Missing PGA or validated regional inputs must wait.",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-24T07%3A05%3A48.468Z&endtime=2026-12-31T10%3A16%3A49.060Z&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake&minmagnitude=5.8&starttime=2026-12-24T10%3A16%3A49.060Z&endtime=2026-12-31T15%3A37%3A23.921Z&orderby=time&limit=20000",
   "private_compute_enabled": false,
   "trigger": "schedule",
-  "last_automatic_success_utc": "2026-12-31T10:16:49.060Z",
-  "last_automatic_run_id": "52946458606",
-  "last_run_id": "52946458606",
+  "last_automatic_success_utc": "2026-12-31T15:37:23.921Z",
+  "last_automatic_run_id": "52992029807",
+  "last_run_id": "52992029807",
   "poll_interval_minutes": 30
 }
